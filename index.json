@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-23",
+  "cities": [
+    {
+      "code": "beijing",
+      "name": "北京",
+      "indexUrl": "https://gitee.com/next-studio/news/raw/master/beijing/index.json",
+      "mirrors": [
+        "https://gitee.com/next-studio/news/raw/master/beijing/index.json",
+        "https://raw.githubusercontent.com/next-beijing-prism/news/main/beijing/index.json",
+        "https://cdn.jsdelivr.net/gh/next-beijing-prism/news@main/beijing/index.json"
+      ],
+      "itemCount": 19
+    }
+  ]
+}
