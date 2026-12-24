@@ -217,3 +217,12 @@ A：全局唯一即可（不同条目不要重用同名文件），建议语义�
 - 棱镜工作室（Gitee）：<https://gitee.com/next-studio>
 - next-beijing-prism（GitHub 组织）：<https://github.com/next-beijing-prism>
 - App 端代码：`utils/news.js`、`config/app.config.js`（`news` 配置节）
+
+---
+
+## 7. 许可协议
+
+本仓库中的文字资讯、JSON 数据、配图等全部内容均采用 [CC0 1.0 通用（公共领域贡献）](https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hans) 协议发布，作者已放弃全部著作权及相关权利。任何人均可自由复制、修改、分发、再发布和商用，无需署名或申请授权。
+
+- 协议全文：[LICENSE](./LICENSE)
+- 转载或引用时欢迎注明来源「星轨计划·北京 news 仓库」，但不作强制要求。
